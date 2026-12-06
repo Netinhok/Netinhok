@@ -2,5 +2,5 @@
 
 - 💻 Formado em TI
 - ⚡ Estudante de ADS
-- 🐍 Atualmente aprendendo python
+- 🐍 Atualmente aprendendo Python
 - 🌐 Quase amador em Html e Css
