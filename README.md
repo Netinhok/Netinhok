@@ -4,3 +4,5 @@
 - ⚡ Estudante de ADS
 - 🐍 Atualmente aprendendo Python
 - 🌐 Quase amador em Html e Css
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Netinhok&layout=compact&langs_count=5&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Netinhok&layout=compact&langs_count=5&theme=dark)
