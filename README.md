@@ -4,7 +4,7 @@
 - ⚡ Estudante de ADS
 - 🐍 Atualmente desenvolvendo projetos em Python
 - 🌐 Conhecimento Avançado em Html e Css
-- 💪 Atuando como freelancerde TI
+- 💪 Atuando como freelancer de TI
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Netinhok&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=Netinhok&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)
 
